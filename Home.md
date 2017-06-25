@@ -1,0 +1,2 @@
+Welcome to the ecn wiki!
+In this page, you will learn everything about EtherCarbon and this amazing token that will serve as a bridge between potential customers and businesses that want to attract customers.
